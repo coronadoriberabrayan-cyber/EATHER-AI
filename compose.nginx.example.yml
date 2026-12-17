@@ -1,0 +1,13 @@
+# Ejemplo para el Nginx Docker compartido del equipo.
+# Integra estos cambios en el compose.yml EXISTENTE; no reemplaces servicios
+# de otros proyectos. El puerto 80 se conserva y el host 8080 apunta a Nginx 8081.
+services:
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+      - "8080:8081"
+    volumes:
+      - ./web:/usr/share/nginx/html
+      - ./aether-proxy.conf:/etc/nginx/conf.d/aether-proxy.conf:ro
+    restart: unless-stopped
