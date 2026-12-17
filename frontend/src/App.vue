@@ -8,7 +8,7 @@ const STORAGE_KEY = 'p6-nexus-conversations';
 const THEME_KEY = 'aether-ai-theme';
 const MODEL_KEY = 'aether-ai-model';
 const theme = ref('light');
-const selectedModel = ref(localStorage.getItem(MODEL_KEY) || 'gemma3:4b');
+const selectedModel = ref(localStorage.getItem(MODEL_KEY) || 'gemma3:1b');
 
 function toggleTheme() {
   theme.value = theme.value === 'light' ? 'dark' : 'light';
@@ -22,7 +22,7 @@ const busy = ref(false);
 const status = ref({
   backend: 'checking',
   ollama: 'checking',
-  defaultModel: 'gemma3:4b',
+  defaultModel: 'gemma3:1b',
   availableModels: []
 });
 const error = ref('');
@@ -119,7 +119,7 @@ async function checkStatus() {
     status.value = {
       backend: 'offline',
       ollama: 'offline',
-      defaultModel: 'gemma3:4b',
+      defaultModel: 'gemma3:1b',
       availableModels: []
     };
   }

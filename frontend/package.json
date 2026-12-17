@@ -1,22 +1,20 @@
 {
-  "name": "aether-ai-frontend",
+  "name": "p6-nexus-frontend",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "dev:3000": "vite --host 0.0.0.0 --port 3000 --strictPort",
-    "dev:5173": "vite --host 0.0.0.0 --port 5173 --strictPort",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
-    "dompurify": "^3.2.4",
-    "marked": "^15.0.7",
+    "dompurify": "^3.5.1",
+    "marked": "^18.4.2",
     "vue": "^3.5.13"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",
-    "vite": "^6.4.6"
+    "vite": "^6.1.0"
   }
 }

@@ -630,8 +630,49 @@ button { cursor: pointer; }
   .message-avatar { width: 27px; height: 27px; flex-basis: 27px; }
 }
 
-
 /* Selector de modelos AETHER AI */
+.model-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: var(--text-muted, #777);
+  font-size: 12px;
+}
+
+.model-picker select {
+  max-width: 150px;
+  min-width: 112px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, rgba(120, 120, 120, .25));
+  border-radius: 10px;
+  background: var(--surface, #fff);
+  color: var(--text, #222);
+  font: inherit;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+}
+
+.model-picker select:focus {
+  border-color: var(--accent, #16a34a);
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, .12);
+}
+
+.model-picker select:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .model-picker {
+    gap: 5px;
+  }
+  .model-picker select {
+    max-width: 125px;
+    min-width: 100px;
+  }
+}
 
 /* Selector de modelos AETHER AI */
 .model-picker {
